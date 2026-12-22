@@ -1,6 +1,6 @@
 # Resolution of Question 17 (`q:radicals`) on Radicals and Combinatorial Detectability in Evolution Algebras
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542749.svg)](https://doi.org/10.5281/zenodo.25542749)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20857%20(PR%20%235020)-informational.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5020)
 
@@ -55,3 +55,9 @@ python3 verify_all.py
 ```
 
 Expected output ends with `ALL CHECKS PASSED`.
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542749](https://doi.org/10.5281/zenodo.25542749)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542748](https://doi.org/10.5281/zenodo.25542748)
+- **Zenodo Record:** https://zenodo.org/record/25542749

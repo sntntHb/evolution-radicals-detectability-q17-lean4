@@ -1,0 +1,33 @@
+{
+  "title": "Formal Resolution of Question 17 (arXiv:2610.22248): Combinatorial Detectability of Radicals and Algebraic Properties in Evolution Algebras",
+  "description": "<p>This work resolves Question 17 (<em>Radicals and combinatorial detectability</em>; FORM-20857) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026), extending Cabrera Casado et al. (arXiv:2404.08752). It asks which algebraic properties of a non-perfect evolution algebra (semiprimeness, primeness, regularity, non-trivial radicals) are read off from one natural basis graph Γ(<em>A</em>, <em>B</em>), from the family <em>G</em>(<em>A</em>) of all graphs, or from neither.</p><p>We establish the complete detectability hierarchy. Over any field <em>K</em>, zero annihilator (no sinks), non-trivial absorption radical (a sink), von Neumann regularity, and unitality (both isolated loops only) are detected by a single graph. Conversely, perfection (<em>A</em>² = <em>A</em>), semiprimeness, primeness, non-trivial Baer/prime radical, solvability, non-zero nilpotent ideals, and non-trivial reductive radical are detected by neither a single graph nor <em>G</em>(<em>A</em>). This is proved via: (1) for char(<em>K</em>) ≠ 2, a 4-dimensional triple (<em>A</em>₁, <em>A</em>₂, <em>A</em>₃) sharing the singleton graph family {[<em>K</em>₄°]}, where <em>A</em>₁ is non-perfect and solvable of index 2, <em>A</em>₂ is non-perfect and prime with no non-zero solvable ideals, and <em>A</em>₃ is perfect; and (2) for char(<em>K</em>) ≠ 2, 3, a 5-dimensional non-perfect pair (<em>B</em>₁, <em>B</em>₂) sharing the same 5-element graph family with trivial versus non-trivial reductive radical.</p><p>The resolution (<code>EvoQ17.question17_complete_resolution</code>) is formalized in <code>Question17RadicalsDetectability.lean</code> (3,713 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms, with a stdlib-only Python suite (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/evolution-radicals-detectability-q17-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "radicals",
+    "semiprimeness",
+    "primeness",
+    "combinatorial detectability",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2404.08752",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
